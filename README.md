@@ -1,4 +1,4 @@
-# PBALend - Educational Lending Protocol 📚
+# HanFi - Educational Lending Protocol 📚
 
 A comprehensive smart contract implementation designed to teach fundamental Solidity concepts through a real-world lending protocol example with dual-token markets and oracle integration.
 
@@ -120,7 +120,7 @@ struct UserData {
 ### 1. Deploy and Setup
 ```solidity
 // Deploy the contract
-PBALend lendingProtocol = new PBALend();
+HanFi lendingProtocol = new HanFi();
 
 // Create a market for USDC loans with ETH collateral
 // 5% annual interest and 80% LTV ratio
